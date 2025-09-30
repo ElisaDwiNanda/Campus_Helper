@@ -1,0 +1,5 @@
+{
+  "name": "Context-Aware Campus Helper",
+  "description": "A smart, context-aware dashboard for students that provides proactive notifications and recommendations based on schedule, location, and weather.",
+  "requestFramePermissions": []
+}
